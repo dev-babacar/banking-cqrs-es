@@ -30,7 +30,7 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
+.vscode/clea
 
 # OS
 .DS_Store
@@ -38,3 +38,5 @@ Thumbs.db
 
 # Logs
 *.log
+
+docs/obsidian/.obsidian/
